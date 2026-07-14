@@ -1,0 +1,2 @@
+function mostrarCarta(){document.getElementById("carta").style.display="block";}
+function crear(){let c=document.createElement("div");c.className="corazon";c.innerHTML="❤️ Isa & Andres ❤️";c.style.left=Math.random()*100+"vw";c.style.fontSize=(18+Math.random()*18)+"px";c.style.animationDuration=(8+Math.random()*8)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),16000);}setInterval(crear,400);
